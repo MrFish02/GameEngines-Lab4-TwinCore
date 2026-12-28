@@ -1,0 +1,12 @@
+.godot/
+.import/
+[Bb]uild/
+[Ee]xport/
+*.exe
+*.pck
+*.zip
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
